@@ -1,4 +1,4 @@
-"""This file contains the database service for the application."""
+# 封装了所有数据库操作的服务，如用户创建、会话查询等。
 
 from typing import (
     List,

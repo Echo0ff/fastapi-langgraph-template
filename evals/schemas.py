@@ -1,4 +1,4 @@
-"""Schemas for evals."""
+# 定义评估流程中使用的API数据模型(Schema)，如评估分数。
 
 from pydantic import (
     BaseModel,

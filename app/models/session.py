@@ -1,4 +1,4 @@
-"""This file contains the session model for the application."""
+# 定义用户会话（Session）的数据库模型。
 
 from typing import (
     TYPE_CHECKING,

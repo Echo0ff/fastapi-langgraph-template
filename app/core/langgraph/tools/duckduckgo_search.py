@@ -1,9 +1,4 @@
-"""DuckDuckGo search tool for LangGraph.
-
-This module provides a DuckDuckGo search tool that can be used with LangGraph
-to perform web searches. It returns up to 10 search results and handles errors
-gracefully.
-"""
+# 定义了一个允许 Agent 使用 DuckDuckGo 进行网络搜索的工具。
 
 from langchain_community.tools import DuckDuckGoSearchResults
 

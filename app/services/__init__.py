@@ -1,4 +1,4 @@
-"""This file contains the services for the application."""
+# 初始化services模块，并导出所有服务。
 
 from app.services.database import database_service
 

@@ -1,4 +1,4 @@
-"""This file contains the authentication schema for the application."""
+# 定义认证和授权相关的API数据模型(Schema)，用于数据校验和序列化。
 
 import re
 from datetime import datetime

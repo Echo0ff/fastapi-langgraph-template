@@ -1,4 +1,4 @@
-"""This file contains the graph utilities for the application."""
+# 提供LangGraph相关的工具函数，如消息格式的准备和转换。
 
 from langchain_core.language_models.chat_models import BaseChatModel
 from langchain_core.messages import trim_messages as _trim_messages

@@ -1,4 +1,4 @@
-"""This file contains the LangGraph Agent/workflow and interactions with the LLM."""
+# AI智能代理的核心文件，定义了LangGraph的图结构、状态和节点逻辑。
 
 from typing import (
     Any,

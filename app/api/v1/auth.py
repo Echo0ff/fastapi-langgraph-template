@@ -1,8 +1,4 @@
-"""Authentication and authorization endpoints for the API.
-
-This module provides endpoints for user registration, login, session management,
-and token verification.
-"""
+# 认证和授权相关的API端点，包括用户注册、登录、会话管理等。
 
 import uuid
 from typing import List

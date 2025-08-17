@@ -1,4 +1,4 @@
-"""This file contains the main application entry point."""
+# FastAPI 应用的主入口文件，负责初始化和启动服务。
 
 import os
 from contextlib import asynccontextmanager

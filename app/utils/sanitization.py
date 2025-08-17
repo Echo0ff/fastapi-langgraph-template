@@ -1,4 +1,4 @@
-"""This file contains the sanitization utilities for the application."""
+# 提供输入清理和验证的工具函数，以防止安全漏洞。
 
 import html
 import re

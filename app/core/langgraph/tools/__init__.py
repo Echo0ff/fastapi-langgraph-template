@@ -1,9 +1,4 @@
-"""LangGraph tools for enhanced language model capabilities.
-
-This package contains custom tools that can be used with LangGraph to extend
-the capabilities of language models. Currently includes tools for web search
-and other external integrations.
-"""
+# 初始化tools模块，并导出所有可用的工具供Agent使用。
 
 from langchain_core.tools.base import BaseTool
 

@@ -1,4 +1,4 @@
-"""This file contains the chat schema for the application."""
+# 定义聊天相关的API数据模型(Schema)，如消息、请求和响应体。
 
 import re
 from typing import (

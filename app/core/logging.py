@@ -1,9 +1,4 @@
-"""Logging configuration and setup for the application.
-
-This module provides structured logging configuration using structlog,
-with environment-specific formatters and handlers. It supports both
-console-friendly development logging and JSON-formatted production logging.
-"""
+# 配置应用的日志系统，支持JSON格式的结构化日志和控制台日志。
 
 import json
 import logging

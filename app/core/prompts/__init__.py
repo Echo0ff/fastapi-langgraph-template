@@ -1,4 +1,4 @@
-"""This file contains the prompts for the agent."""
+# 初始化prompts模块，加载并提供系统提示(System Prompt)。
 
 import os
 from datetime import datetime

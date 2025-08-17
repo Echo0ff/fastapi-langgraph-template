@@ -1,8 +1,4 @@
-"""API v1 router configuration.
-
-This module sets up the main API router and includes all sub-routers for different
-endpoints like authentication and chatbot functionality.
-"""
+# API v1 的主路由文件，聚合了所有版本化的API路由。
 
 from fastapi import APIRouter
 

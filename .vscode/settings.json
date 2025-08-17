@@ -20,7 +20,7 @@
         "editor.codeActionsOnSave": {
             "source.organizeImports": "explicit"
         },
-        "editor.formatOnSave": true,
+        "editor.formatOnSave": false,
     },
     "python.analysis.autoImportCompletions": true,
     "python.analysis.indexing": true,

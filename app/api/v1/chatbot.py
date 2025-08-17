@@ -1,8 +1,4 @@
-"""Chatbot API endpoints for handling chat interactions.
-
-This module provides endpoints for chat interactions, including regular chat,
-streaming chat, message history management, and chat history clearing.
-"""
+# 聊天机器人（Agent）的API端点，处理用户的聊天消息请求。
 
 import json
 from typing import List

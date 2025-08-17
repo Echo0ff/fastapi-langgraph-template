@@ -1,4 +1,4 @@
-"""This file contains the thread model for the application."""
+# 定义会话线程（Thread）的数据库模型，用于LangGraph的持久化。
 
 from datetime import (
     UTC,

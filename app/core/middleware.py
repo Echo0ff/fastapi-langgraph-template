@@ -1,4 +1,4 @@
-"""Custom middleware for tracking metrics and other cross-cutting concerns."""
+# 定义 FastAPI 的中间件，例如用于记录请求指标的中间件。
 
 import time
 from typing import Callable

@@ -1,4 +1,4 @@
-"""Helper functions for the evaluation process."""
+# 评估器所需的辅助函数，如分数计算、报告生成和数据处理。
 
 import json
 import os

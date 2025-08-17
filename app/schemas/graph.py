@@ -1,4 +1,4 @@
-"""This file contains the graph schema for the application."""
+# 定义LangGraph智能代理的状态模型(Schema)。
 
 import re
 import uuid

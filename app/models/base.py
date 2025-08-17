@@ -1,4 +1,4 @@
-"""Base models and common imports for all models."""
+# 定义数据库模型的基础类，为所有数据表模型提供通用结构。
 
 from datetime import datetime, UTC
 from typing import List, Optional

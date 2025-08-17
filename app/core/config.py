@@ -1,9 +1,4 @@
-"""Application configuration management.
-
-This module handles environment-specific configuration loading, parsing, and management
-for the application. It includes environment detection, .env file loading, and
-configuration value parsing.
-"""
+# 应用配置管理，通过环境变量加载不同环境（开发、生产等）的配置。
 
 import json
 import os

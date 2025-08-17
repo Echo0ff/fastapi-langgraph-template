@@ -1,7 +1,4 @@
-"""Prometheus metrics configuration for the application.
-
-This module sets up and configures Prometheus metrics for monitoring the application.
-"""
+# 设置 Prometheus 监控指标，用于收集和暴露应用的性能数据。
 
 from prometheus_client import Counter, Histogram, Gauge
 from starlette_prometheus import metrics, PrometheusMiddleware

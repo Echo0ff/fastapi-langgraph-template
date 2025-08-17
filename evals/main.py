@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Command-line interface for running evaluations."""
+# 评估流程的主入口文件，负责解析参数并启动评估器。
 
 import argparse
 import asyncio

@@ -1,9 +1,4 @@
-"""Rate limiting configuration for the application.
-
-This module configures rate limiting using slowapi, with default limits
-defined in the application settings. Rate limits are applied based on
-remote IP addresses.
-"""
+# 设置应用接口的速率限制，防止恶意请求和过载。
 
 from slowapi import Limiter
 from slowapi.util import get_remote_address

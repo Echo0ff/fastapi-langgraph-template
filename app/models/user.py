@@ -1,4 +1,4 @@
-"""This file contains the user model for the application."""
+# 定义用户（User）的数据库模型，包含用户认证和密码管理。
 
 from typing import (
     TYPE_CHECKING,

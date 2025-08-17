@@ -1,4 +1,4 @@
-"""Evaluator for evals."""
+# AI模型评估器的核心逻辑，负责运行评估并生成报告。
 
 import asyncio
 import os

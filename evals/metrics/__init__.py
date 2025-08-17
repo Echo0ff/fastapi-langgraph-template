@@ -1,4 +1,4 @@
-"""Metrics for evals."""
+# 初始化评估指标模块，动态加载所有评估维度的Prompt。
 
 import os
 

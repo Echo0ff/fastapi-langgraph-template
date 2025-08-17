@@ -1,4 +1,4 @@
-"""This file contains the authentication utilities for the application."""
+# 提供认证相关的工具函数，例如创建和验证JWT令牌。
 
 import re
 from datetime import (
